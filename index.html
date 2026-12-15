@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1513">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="stlye.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="game-container">
+        <header class="game-header">
+            <div>
+                <p class="eyebrow">ARCADE CLASSIC</p>
+                <h1>Snake <span>Game</span></h1>
+            </div>
+            <div class="score-card" aria-live="polite">
+                <span class="score-label">SCORE</span>
+                <span id="score" class="score-value">0</span>
+            </div>
+        </header>
+
+        <section class="game-panel" aria-label="Snake game">
+            <div class="board-wrap">
+                <canvas id="game-board" width="400" height="400" role="img"
+                    aria-label="Snake game board. Use arrow keys, WASD, swipe, or the direction buttons to move.">
+                </canvas>
+                <div id="game-overlay" class="game-overlay">
+                    <div class="overlay-card">
+                        <span class="overlay-icon" aria-hidden="true">🐍</span>
+                        <h2 id="overlay-title">Ready to play?</h2>
+                        <p id="game-message">Eat the fruit. Don't hit the walls or yourself.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-actions">
+                <button id="start-btn" class="button button-primary" type="button">Start game</button>
+                <button id="restart-btn" class="button button-secondary" type="button">Restart</button>
+            </div> 
+            <div class="difficulty">
+                <label for="level">choose level;</label>
+                <select id="level">
+                    <option value="easy">Easy</option>
+                    <option value="normal"selected>Normal</option>
+                    <option value="hard">Hard</option>
+                 </select>
+            </div>
+ 
+            <div class="touch-controls" aria-label="Touch direction controls">
+                <button class="direction-button up" type="button" data-direction="up" aria-label="Move up">↑</button>
+                <button class="direction-button left" type="button" data-direction="left" aria-label="Move left">←</button>
+                <button class="direction-button down" type="button" data-direction="down" aria-label="Move down">↓</button>
+                <button class="direction-button right" type="button" data-direction="right" aria-label="Move right">→</button>
+            </div>
+        </section>
+
+        <footer class="game-hint">
+            <span class="desktop-hint">Use <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> or <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to move</span>
+            <span class="mobile-hint">Swipe the board or use the direction buttons</span>
+            <span class="pause-hint">Press <kbd>Space</kbd> to pause</span>
+        </footer>
+    </main>
+</body>
+</html>
